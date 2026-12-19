@@ -4,13 +4,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Omkar12-C/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Omkar12-C/LEETCODE/tree/master/0055-jump-game) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Omkar12-C/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Omkar12-C/LEETCODE/tree/master/0055-jump-game) |
 ## Greedy
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Omkar12-C/LEETCODE/tree/master/0055-jump-game) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Omkar12-C/LEETCODE/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
